@@ -631,6 +631,9 @@
   "mathiasfrohlich.Kotlin": {
     "repository": "https://github.com/mathiasfrohlich/vscode-kotlin"
   },
+  "matteoragni.vscode-opendrive-viewer": {
+    "repository": "https://github.com/MatteoRagni/vscode-opendrive-viewer"
+  },
   "max-SS.Cyberpunk": {
     "repository": "https://github.com/prometheux-ar/cyberpunk"
   },
